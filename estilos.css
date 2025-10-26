@@ -1,0 +1,128 @@
+body {
+    background-color: #f0f0f0; 
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+hr {
+    width: 80%;
+    margin: 40px auto;
+    border: 0;
+    border-top: 1px solid #ccc;
+}
+
+
+#contenedor-principal {
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    padding: 20px;
+}
+
+#imagenPrincipal {
+    width: 300px; 
+    height: auto;
+    display: block; 
+    cursor: pointer; 
+    border: none; 
+    transition: border 0.1s ease;
+}
+
+.borde-rojo {
+    border: 2px solid red !important; 
+}
+
+
+#contenedor-password {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: white; 
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    max-width: 400px;
+    margin: 30px auto 0 auto;
+}
+
+.select-group select {
+    padding: 8px;
+    margin: 5px;
+    font-size: 16px;
+}
+
+#btnIngresar {
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+#contenedor-stickers {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: white; 
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+.sticker-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.sticker-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.sticker-item img {
+    width: 100px; 
+    height: 100px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.sticker-item input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    text-align: center;
+    font-size: 16px;
+}
+
+#btnVerificarStickers {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+.correcto, .incorrecto, #resultadoPassword, #resultadoStickers {
+    margin-top: 15px;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+.correcto {
+    color: green;
+}
+
+.incorrecto {
+    color: red;
+}
